@@ -1,0 +1,15 @@
+C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Commands\bin\Debug\net10.0\Commands.deps.json
+C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Commands\bin\Debug\net10.0\Commands.dll
+C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Commands\bin\Debug\net10.0\Commands.pdb
+C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Commands\bin\Debug\net10.0\Contracts.dll
+C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Commands\bin\Debug\net10.0\Contracts.pdb
+C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Commands\obj\Debug\net10.0\Commands.csproj.AssemblyReference.cache
+C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Commands\obj\Debug\net10.0\Commands.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Commands\obj\Debug\net10.0\Commands.AssemblyInfoInputs.cache
+C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Commands\obj\Debug\net10.0\Commands.AssemblyInfo.cs
+C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Commands\obj\Debug\net10.0\Commands.csproj.CoreCompileInputs.cache
+C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Commands\obj\Debug\net10.0\Commands.csproj.Up2Date
+C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Commands\obj\Debug\net10.0\Commands.dll
+C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Commands\obj\Debug\net10.0\refint\Commands.dll
+C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Commands\obj\Debug\net10.0\Commands.pdb
+C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Commands\obj\Debug\net10.0\ref\Commands.dll

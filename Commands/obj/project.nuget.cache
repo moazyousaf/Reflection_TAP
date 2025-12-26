@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "g3mZlN2jTfg=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\moazy\\CS\\Anno 3\\TAP\\2025\\LAB\\Reflection-prova\\Commands\\Commands.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\moazy\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.1\\microsoft.extensions.dependencyinjection.abstractions.10.0.1.nupkg.sha512",
+    "C:\\Users\\moazy\\.nuget\\packages\\microsoft.extensions.logging.abstractions\\10.0.1\\microsoft.extensions.logging.abstractions.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
