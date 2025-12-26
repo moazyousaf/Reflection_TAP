@@ -1,0 +1,13 @@
+# Cartelle di output della build
+[Bb]in/
+[Ob]j/
+
+# File utente e impostazioni IDE
+.vscode/
+.vs/
+*.user
+*.suo
+
+# Log e file temporanei
+*.log
+.DS_Store
