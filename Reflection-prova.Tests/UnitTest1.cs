@@ -49,7 +49,7 @@ public class HelloCommandTests
 public class LogCommandTests
 {
     [Fact]
-    public void Execute_DeveRestituireIlTempoCorrente()
+    public void Execute_DeveRestituireLogEOutput()
     {
         var mockOutput = new Mock<ITextOutput>();
         var mockLogger = new Mock<ILogger<LogCommand>>();

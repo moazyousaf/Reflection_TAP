@@ -107,3 +107,4 @@ C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Reflection-prova.Tests\ob
 C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Reflection-prova.Tests\obj\Debug\net10.0\Reflection-prova.Tests.pdb
 C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Reflection-prova.Tests\obj\Debug\net10.0\Reflection-prova.Tests.genruntimeconfig.cache
 C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Reflection-prova.Tests\obj\Debug\net10.0\ref\Reflection-prova.Tests.dll
+C:\Users\moazy\CS\Anno 3\TAP\2025\LAB\Reflection-prova\Reflection-prova.Tests\obj\Debug\net10.0\Reflection-prova.Tests.sourcelink.json
